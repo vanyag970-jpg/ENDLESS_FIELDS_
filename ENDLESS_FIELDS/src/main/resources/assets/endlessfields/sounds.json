@@ -1,0 +1,8 @@
+{
+  "whale_call": {
+    "subtitle": "subtitles.endlessfields.whale_call",
+    "sounds": [
+      { "name": "endlessfields:whale_call", "stream": true, "attenuation_distance": 128 }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="endlessfields"
+version="0.1.0-alpha"
+displayName="ENDLESS FIELDS"
+authors="ENDLESS FIELDS Project"
+description='''A first playable prototype of the ENDLESS FIELDS horror level.'''
+[[dependencies.endlessfields]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.endlessfields]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
